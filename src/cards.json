@@ -1,0 +1,1081 @@
+{
+  "frontal_lobe": {
+    "zh": "额叶",
+    "en": "Frontal lobe",
+    "aliases": [
+      "额皮质",
+      "frontal cortex"
+    ],
+    "location": {
+      "zh": "位于中央沟前方，由额极延伸到中央前回。",
+      "en": "The frontal lobe extends from the frontal pole to the precentral gyrus, in front of the central sulcus."
+    },
+    "function": {
+      "zh": "前部的前额叶皮层参与计划与决策，靠后的运动区参与准备和执行动作。",
+      "en": "Prefrontal areas help plan and choose actions. Motor areas farther back help prepare and execute them."
+    },
+    "example": {
+      "zh": "记住要在第二个路口转弯，再抬手打转向灯，是两个不同阶段的任务。",
+      "en": "Keeping the second turn in mind and then reaching for the indicator illustrate different demands on frontal areas."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "PoN 6.1 · Reward and Reinforcement Learning · pp. 26",
+      "PoN 8.1 · Learning and Memory 1 · pp. 12"
+    ]
+  },
+  "parietal_lobe": {
+    "zh": "顶叶",
+    "en": "Parietal lobe",
+    "aliases": [
+      "顶皮层",
+      "parietal cortex"
+    ],
+    "location": {
+      "zh": "位于中央沟后方。其前缘是中央后回，下方与颞叶相邻。",
+      "en": "It lies behind the central sulcus, with the postcentral gyrus at its front and the temporal lobe below."
+    },
+    "function": {
+      "zh": "顶叶整合来自身体和视觉的信息，支持空间注意与伸手定位。",
+      "en": "Parietal networks combine body and visual signals to direct attention and guide reaching."
+    },
+    "example": {
+      "zh": "伸手拿杯子时，你需要知道杯子在哪儿，也需要知道手在哪儿。",
+      "en": "To reach for a cup, you need to locate both the cup and your hand."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://www.brainfacts.org/brain-anatomy-and-function/anatomy/2022/major-brain-landmarks-110822"
+    ]
+  },
+  "temporal_lobe": {
+    "zh": "颞叶",
+    "en": "Temporal lobe",
+    "aliases": [
+      "颞皮层",
+      "temporal cortex"
+    ],
+    "location": {
+      "zh": "位于大脑两侧的外侧沟下方。沿颞叶向内可找到海马和杏仁核。",
+      "en": "It lies below the lateral sulcus on each side. The hippocampus and amygdala sit deep in its medial part."
+    },
+    "function": {
+      "zh": "颞上部参与听觉加工，内侧颞叶的结构则参与形成新的事件记忆。",
+      "en": "Superior temporal areas process sounds. Medial temporal structures help form new memories of events."
+    },
+    "example": {
+      "zh": "听清朋友说的话和隔天回想这次谈话，会用到颞叶内不同的网络。",
+      "en": "Hearing a friend's words and recalling the conversation the next day draw on different temporal networks."
+    },
+    "refs": [
+      "https://www.brainfacts.org/brain-anatomy-and-function/anatomy/2022/major-brain-landmarks-110822",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-3-explicit-memories-episodic-and-semantic-memories",
+      "PoN 8.1 · Learning and Memory 1 · pp. 5–8"
+    ]
+  },
+  "occipital_lobe": {
+    "zh": "枕叶",
+    "en": "Occipital lobe",
+    "aliases": [
+      "枕皮层",
+      "occipital cortex"
+    ],
+    "location": {
+      "zh": "位于大脑半球最后方。沿内侧面可找到距状沟。",
+      "en": "It forms the back of each hemisphere. The calcarine sulcus runs along its medial surface."
+    },
+    "function": {
+      "zh": "枕叶的多个视觉区处理视野位置、边缘方向等特征，并与颞叶、顶叶交换信息。",
+      "en": "Occipital areas process features such as visual position and edge orientation and exchange information with temporal and parietal areas."
+    },
+    "example": {
+      "zh": "读一个字时，笔画的方向属于早期视觉系统需要分辨的特征。",
+      "en": "When you read a letter, the orientation of its strokes is one feature the early visual system must distinguish."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "PoN 11.1 · The Visual System, Perception · pp. 25, 31–35"
+    ]
+  },
+  "precentral_gyrus": {
+    "zh": "中央前回",
+    "en": "Precentral gyrus",
+    "aliases": [
+      "M1",
+      "初级运动皮层",
+      "初级运动皮质",
+      "primary motor cortex"
+    ],
+    "location": {
+      "zh": "位于额叶后缘，紧贴中央沟前方。跨过中央沟就是中央后回。",
+      "en": "It runs along the back of the frontal lobe, just in front of the central sulcus and opposite the postcentral gyrus."
+    },
+    "function": {
+      "zh": "这里包含初级运动皮层，其下行信号参与控制对侧肢体的随意动作。",
+      "en": "It contains primary motor cortex, whose descending signals contribute to voluntary movements of the opposite limbs."
+    },
+    "example": {
+      "zh": "试着单独抬起右手食指。左侧运动皮层的手部区域参与控制这个动作。",
+      "en": "Raise your right index finger. The hand area of your left motor cortex contributes to this movement."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control"
+    ]
+  },
+  "postcentral_gyrus": {
+    "zh": "中央后回",
+    "en": "Postcentral gyrus",
+    "aliases": [
+      "S1",
+      "初级躯体感觉皮层",
+      "初级体感皮层",
+      "primary somatosensory cortex"
+    ],
+    "location": {
+      "zh": "在顶叶前缘，紧贴中央沟后方，与中央前回隔沟相望。",
+      "en": "It lies at the front of the parietal lobe, immediately behind the central sulcus and across from the precentral gyrus."
+    },
+    "function": {
+      "zh": "这里包含初级躯体感觉皮层，按身体部位组织触觉等传入信号。",
+      "en": "It contains primary somatosensory cortex, where incoming signals such as touch are organized by body region."
+    },
+    "example": {
+      "zh": "闭眼时，别人轻点你的右手食指，你仍能分辨哪根手指被碰到。",
+      "en": "With your eyes closed, you can often identify which finger someone lightly tapped on your right hand."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "PoN 8.2 · Learning and Memory 2 · pp. 3"
+    ]
+  },
+  "hippocampus": {
+    "zh": "海马",
+    "en": "Hippocampus",
+    "aliases": [
+      "海马体",
+      "hippocampal",
+      "HC",
+      "CA1",
+      "CA3",
+      "齿状回",
+      "dentate gyrus",
+      "DG"
+    ],
+    "location": {
+      "zh": "位于内侧颞叶深部，沿侧脑室下角延展，头部靠近杏仁核。",
+      "en": "It lies deep in the medial temporal lobe along the inferior horn of the lateral ventricle, with its head near the amygdala."
+    },
+    "function": {
+      "zh": "海马把事件中的地点、人物和经历联系起来，也参与空间导航。齿状回、CA3 和 CA1 可在课程中进一步区分，模型在这里标出海马整体。",
+      "en": "The hippocampus links places, people and experiences within an event and contributes to spatial navigation. The course distinguishes the dentate gyrus, CA3 and CA1. The model highlights the hippocampus as a whole."
+    },
+    "example": {
+      "zh": "次日回想昨天和谁在图书馆见面，需要把人物与地点重新联系起来。",
+      "en": "Remembering whom you met in the library yesterday requires bringing the person and the place back together."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-3-explicit-memories-episodic-and-semantic-memories",
+      "PoN 8.1 · Learning and Memory 1 · pp. 7, 19",
+      "PoN 8.2 · Learning and Memory 2 · pp. 2–5"
+    ]
+  },
+  "amygdala": {
+    "zh": "杏仁核",
+    "en": "Amygdala",
+    "aliases": [
+      "杏仁体",
+      "amygdaloid complex"
+    ],
+    "location": {
+      "zh": "位于内侧颞叶前部，在海马头的前方，由多个核团组成。",
+      "en": "This cluster of nuclei lies in the anterior medial temporal lobe, in front of the head of the hippocampus."
+    },
+    "function": {
+      "zh": "杏仁核参与学习线索的情绪意义，包括哪些声音预示威胁或奖赏。",
+      "en": "Amygdala circuits help learn the emotional significance of cues, including sounds that predict threat or reward."
+    },
+    "example": {
+      "zh": "警报声反复与危险相伴后，声音本身就可能让你提高警觉。",
+      "en": "After an alarm has repeatedly accompanied danger, the sound alone may put you on alert."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states",
+      "PoN 9.1 · Attention and Emotion · pp. 13, 15–17"
+    ]
+  },
+  "thalamus": {
+    "zh": "丘脑",
+    "en": "Thalamus",
+    "aliases": [
+      "背侧丘脑",
+      "dorsal thalamus"
+    ],
+    "location": {
+      "zh": "左右丘脑位于脑中央、第三脑室两侧，处在脑干上方。",
+      "en": "The two thalami flank the third ventricle near the center of the brain, above the brainstem."
+    },
+    "function": {
+      "zh": "不同核团把特定的感觉或运动相关信息传向皮层，也接收皮层反馈。",
+      "en": "Distinct thalamic nuclei route sensory or movement-related information to cortex and receive cortical feedback."
+    },
+    "example": {
+      "zh": "追踪视觉通路时，可在丘脑后外侧找到外侧膝状体，它把视网膜信号传向枕叶。",
+      "en": "When tracing the visual pathway, look for the lateral geniculate region of the posterior thalamus. It relays retinal signals toward the occipital lobe."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "PoN 11.1 · The Visual System, Perception · pp. 34–35"
+    ]
+  },
+  "hypothalamus": {
+    "zh": "下丘脑",
+    "en": "Hypothalamus",
+    "aliases": [
+      "hypothalamic region"
+    ],
+    "location": {
+      "zh": "位于丘脑下方、第三脑室底部附近，与垂体相连。",
+      "en": "It lies below the thalamus near the floor of the third ventricle and connects with the pituitary gland."
+    },
+    "function": {
+      "zh": "它整合体内状态，协调自主神经、内分泌与行为反应，参与调节温度、口渴和睡眠节律。",
+      "en": "It integrates internal signals and coordinates autonomic, endocrine and behavioral responses involved in temperature, thirst and daily rhythms."
+    },
+    "example": {
+      "zh": "运动后水分流失，口渴和保水反应都有助于恢复水平衡。",
+      "en": "After exercise, thirst and water conservation help restore fluid balance."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states",
+      "PoN 9.1 · Attention and Emotion · pp. 13"
+    ]
+  },
+  "caudate": {
+    "zh": "尾状核",
+    "en": "Caudate nucleus",
+    "aliases": [
+      "caudate",
+      "背侧纹状体",
+      "dorsal striatum",
+      "伏隔核",
+      "伏核",
+      "NAc",
+      "nucleus accumbens"
+    ],
+    "location": {
+      "zh": "尾状核呈弯曲的长带，头部邻近侧脑室前角，体部沿侧脑室延伸。",
+      "en": "The caudate curves beside the lateral ventricle. Its broad head borders the frontal horn and its body follows the ventricle."
+    },
+    "function": {
+      "zh": "它与壳核同属背侧纹状体。尾状核参与根据目标与以往结果选择行动。",
+      "en": "With the putamen it forms the dorsal striatum. Caudate circuits help select actions using goals and previous outcomes."
+    },
+    "example": {
+      "zh": "比较目标导向选择与奖赏动机时，可先找到尾状核头。伏隔核在尾状核头与壳核前下方交界附近，当前高亮仅显示尾状核。",
+      "en": "To compare goal-directed choice with reward motivation, first find the caudate head. The nucleus accumbens lies near its lower anterior junction with the putamen. The highlight shows the caudate."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-2-implicit-memories-associative-vs-nonassociative-learning",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control · pp. 26",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/14-3-neural-circuitry-of-drug-reward",
+      "PoN 7.2 · Mood, Habits and Addiction · pp. 28–29"
+    ]
+  },
+  "putamen": {
+    "zh": "壳核",
+    "en": "Putamen",
+    "aliases": [
+      "壳",
+      "背侧纹状体",
+      "dorsal striatum"
+    ],
+    "location": {
+      "zh": "位于大脑深部，在苍白球的外侧，与尾状核共同组成背侧纹状体。",
+      "en": "It lies deep in each hemisphere, lateral to the globus pallidus. Together with the caudate it forms the dorsal striatum."
+    },
+    "function": {
+      "zh": "壳核接受感觉运动皮层等区域的输入，参与习得和执行熟练动作。",
+      "en": "The putamen receives input from sensorimotor cortex, among other regions, and helps learn and carry out practiced actions."
+    },
+    "example": {
+      "zh": "一串指法练熟之后，动作间的衔接会变得顺畅。",
+      "en": "As a sequence of finger movements becomes familiar, the transitions grow smoother."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-2-implicit-memories-associative-vs-nonassociative-learning",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control · pp. 26"
+    ]
+  },
+  "globus_pallidus": {
+    "zh": "苍白球",
+    "en": "Globus pallidus",
+    "aliases": [
+      "苍白核",
+      "pallidum",
+      "GPi",
+      "GPe"
+    ],
+    "location": {
+      "zh": "在壳核内侧。外侧部与内侧部毗邻，连接对象有所不同。",
+      "en": "It lies medial to the putamen. Its neighboring external and internal segments have different connections."
+    },
+    "function": {
+      "zh": "外侧部调节基底节内部活动，内侧部是主要输出核之一，对运动丘脑等靶区发出抑制性信号。",
+      "en": "The external segment regulates activity within basal ganglia circuits. The internal segment is a major output nucleus and inhibits targets including motor thalamus."
+    },
+    "example": {
+      "zh": "想象从几种可能动作中选定一次按键。苍白球输出参与调节哪些动作得到执行。",
+      "en": "Consider choosing one key to press from several options. Pallidal output helps regulate which actions are expressed."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+      "PoN 12.1 · Movement Disorders and Basal Ganglia · pp. 16",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control · pp. 26"
+    ]
+  },
+  "corpus_callosum": {
+    "zh": "胼胝体",
+    "en": "Corpus callosum",
+    "aliases": [
+      "脑胼胝体",
+      "callosal fibers"
+    ],
+    "location": {
+      "zh": "在大脑纵裂深处。从正中面看，它在侧脑室上方弯成拱形。",
+      "en": "Deep within the longitudinal fissure, it forms an arch above the lateral ventricles when viewed near the midline."
+    },
+    "function": {
+      "zh": "这束白质纤维连接左右大脑皮层，支持两个半球交换信息。",
+      "en": "This white-matter bundle connects cortical areas in the left and right hemispheres, allowing them to exchange information."
+    },
+    "example": {
+      "zh": "双手以不同节奏敲击桌面时，两个半球需要协调各自的运动活动。",
+      "en": "Tapping a different rhythm with each hand requires coordination between the two hemispheres."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    ]
+  },
+  "lateral_ventricle": {
+    "zh": "侧脑室",
+    "en": "Lateral ventricle",
+    "aliases": [
+      "侧脑室腔",
+      "lateral ventricles",
+      "脑脊液",
+      "CSF"
+    ],
+    "location": {
+      "zh": "每侧半球深部各有一个侧脑室，其弯曲的腔隙延伸到多个脑叶。",
+      "en": "Each cerebral hemisphere contains a curved lateral ventricle whose horns extend into several lobes."
+    },
+    "function": {
+      "zh": "侧脑室容纳脑脊液。脉络丛分泌的脑脊液可经室间孔流向第三脑室。",
+      "en": "Each lateral ventricle holds cerebrospinal fluid. Fluid made by the choroid plexus can pass through an interventricular foramen into the third ventricle."
+    },
+    "example": {
+      "zh": "在脑部扫描中沿脑室追踪液体空间，可以帮助定位紧邻的尾状核。",
+      "en": "On a brain scan, following this fluid space helps you locate the adjacent caudate nucleus."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+    ]
+  },
+  "cerebellum": {
+    "zh": "小脑",
+    "en": "Cerebellum",
+    "aliases": [
+      "cerebellar hemispheres",
+      "小脑半球",
+      "小脑蚓"
+    ],
+    "location": {
+      "zh": "位于枕叶下方、脑桥和延髓后方。两侧小脑半球之间由蚓部相连。",
+      "en": "It sits below the occipital lobes and behind the pons and medulla. The vermis lies between its two hemispheres."
+    },
+    "function": {
+      "zh": "小脑利用感觉反馈与对动作后果的预测来调整动作的时序和精度。",
+      "en": "The cerebellum uses sensory feedback and predictions about movement to adjust timing and accuracy."
+    },
+    "example": {
+      "zh": "第一次伸手略微越过杯子，下次能减小误差，小脑参与这种运动适应。",
+      "en": "If your first reach overshoots a cup, your next reach can be more accurate. The cerebellum contributes to this adaptation."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control · pp. 2, 4, 21"
+    ]
+  },
+  "midbrain": {
+    "zh": "中脑",
+    "en": "Midbrain",
+    "aliases": [
+      "mesencephalon",
+      "脑干",
+      "brainstem",
+      "黑质",
+      "substantia nigra",
+      "VTA",
+      "腹侧被盖区"
+    ],
+    "location": {
+      "zh": "位于脑干最上端，在脑桥和间脑之间。黑质和上丘都是其中的结构。",
+      "en": "The uppermost part of the brainstem lies between the pons and diencephalon and contains the substantia nigra and superior colliculus."
+    },
+    "function": {
+      "zh": "中脑的上丘帮助调整视线，黑质和腹侧被盖区内的多巴胺神经元分别参与动作调节和奖赏学习。这里显示中脑整体。",
+      "en": "The superior colliculus helps orient gaze. Dopamine neurons in the substantia nigra and ventral tegmental area contribute to movement regulation and reward learning, respectively. The highlight shows the whole midbrain."
+    },
+    "example": {
+      "zh": "余光中出现一束亮光，你很快转眼看去，上丘参与这类定向反应。",
+      "en": "When a light appears in your peripheral vision, the superior colliculus helps orient your gaze toward it."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control · pp. 25",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/14-3-neural-circuitry-of-drug-reward"
+    ]
+  },
+  "pons": {
+    "zh": "脑桥",
+    "en": "Pons",
+    "aliases": [
+      "桥脑",
+      "脑干",
+      "brainstem"
+    ],
+    "location": {
+      "zh": "位于中脑与延髓之间，在小脑前方，从侧面可看到脑干前部的隆起。",
+      "en": "It lies between the midbrain and medulla, in front of the cerebellum. Its ventral surface forms the bulge visible in side view."
+    },
+    "function": {
+      "zh": "脑桥核把大脑皮层的信号转送给小脑，有助于协调计划中的动作。",
+      "en": "Pontine nuclei convey signals from cerebral cortex toward the cerebellum, helping coordinate planned movements."
+    },
+    "example": {
+      "zh": "伸手接球时，小脑会收到关于计划动作的信息，脑桥核是其中一个中转站。",
+      "en": "While you reach for a ball, the cerebellum receives information about the intended movement through relays that include pontine nuclei."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control · pp. 25"
+    ]
+  },
+  "medulla": {
+    "zh": "延髓",
+    "en": "Medulla oblongata",
+    "aliases": [
+      "medulla",
+      "延脑",
+      "髓脑",
+      "脑干",
+      "brainstem"
+    ],
+    "location": {
+      "zh": "脑干最下段，上接脑桥，下连脊髓。",
+      "en": "The lowest part of the brainstem joins the pons above to the spinal cord below."
+    },
+    "function": {
+      "zh": "延髓内的网络参与调节呼吸、血压和吞咽。许多运动与感觉通路也经过这里。",
+      "en": "Medullary networks help regulate breathing, blood pressure and swallowing. Many motor and sensory pathways also pass through it."
+    },
+    "example": {
+      "zh": "喝一口水时，吞咽和呼吸需要在很短的时间内协调。",
+      "en": "When you take a sip of water, swallowing and breathing must be coordinated within a short interval."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "PoN 11.2 · Spinal and Brain Mechanisms of Movement Control · pp. 25, 28, 32"
+    ]
+  },
+  "cingulate_gyrus": {
+    "zh": "扣带回",
+    "en": "Cingulate gyrus",
+    "aliases": [
+      "cingulate cortex",
+      "扣带皮层",
+      "前扣带",
+      "ACC"
+    ],
+    "location": {
+      "zh": "沿大脑半球内侧面弯行，在胼胝体上方形成一条弧带。",
+      "en": "It follows an arc along the medial surface of each hemisphere, above the corpus callosum."
+    },
+    "function": {
+      "zh": "扣带回不同部分分工不同。前部参与监测表现、评估努力和调节行为，后部与记忆等网络联系密切。",
+      "en": "Its subdivisions have different roles. Anterior areas help monitor performance, weigh effort and adjust behavior. Posterior areas interact with memory networks."
+    },
+    "example": {
+      "zh": "发现按错键后，你在下一次回答时格外留心，体现了行为监测与调整。",
+      "en": "After noticing a wrong keypress, you pay closer attention to the next response, an example of monitoring and adjustment."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states",
+      "PoN 9.1 · Attention and Emotion · pp. 13",
+      "PoN 13.2 · Social Neuroscience · pp. 17"
+    ]
+  },
+  "lateral_geniculate": {
+    "zh": "外侧膝状体",
+    "en": "Lateral geniculate body",
+    "aliases": [
+      "外侧膝状核",
+      "lateral geniculate nucleus",
+      "LGN",
+      "LGNd"
+    ],
+    "location": {
+      "zh": "在丘脑后外侧，可沿视觉通路从视束追踪到这里。",
+      "en": "It lies at the posterolateral thalamus and can be reached by tracing the optic tract."
+    },
+    "function": {
+      "zh": "其主要核团保留视野的空间排列，接收视网膜输入，经视辐射传往初级视觉皮层。",
+      "en": "Its principal nucleus receives retinal input, preserves the spatial layout of the visual field and projects through the optic radiations to primary visual cortex."
+    },
+    "example": {
+      "zh": "注视屏幕中央时，右半视野中的闪光经左侧外侧膝状体传向左侧枕叶。",
+      "en": "While you fixate the screen center, a flash in the right visual field is relayed through the left lateral geniculate body toward left occipital cortex."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "PoN 11.1 · The Visual System, Perception · pp. 25, 34–35"
+    ]
+  },
+  "central_sulcus": {
+    "zh": "中央沟",
+    "en": "Central sulcus",
+    "aliases": [
+      "Rolandic sulcus",
+      "中央裂"
+    ],
+    "location": {
+      "zh": "位于中央前回和中央后回之间，从半球上缘向外下方延伸。",
+      "en": "It separates the precentral and postcentral gyri and descends toward the lateral surface from the upper margin of the hemisphere."
+    },
+    "function": {
+      "zh": "这条沟是区分额叶与顶叶的地标，前后分别邻接初级运动区和躯体感觉区。",
+      "en": "This groove marks the frontal–parietal boundary, with primary motor areas in front and primary somatosensory areas just behind."
+    },
+    "example": {
+      "zh": "沿这条沟寻找中央前回，再越过沟看中央后回，比较移动手指与感知触碰的皮层位置。",
+      "en": "Trace the groove to find the precentral gyrus, then cross it to compare regions involved in finger movement and fingertip touch."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems"
+    ]
+  },
+  "lateral_sulcus": {
+    "zh": "外侧沟",
+    "en": "Lateral sulcus",
+    "aliases": [
+      "外侧裂",
+      "Sylvian fissure",
+      "lateral fissure"
+    ],
+    "location": {
+      "zh": "在半球外侧面，将下方的颞叶与上方的额叶和顶叶分开。",
+      "en": "On the lateral hemisphere it separates the temporal lobe below from the frontal and parietal lobes above."
+    },
+    "function": {
+      "zh": "这条深沟提供解剖定位，其深处藏着岛叶和颞叶上面的听觉结构。",
+      "en": "This deep fissure is a landmark for locating the insula and auditory structures on the upper surface of the temporal lobe."
+    },
+    "example": {
+      "zh": "从侧面顺着外侧沟观察，理解为什么在完整脑表面很难看到岛叶。",
+      "en": "Follow the fissure from the side to see why the surface of the insula is hidden on an intact brain."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://neuroimage.usc.edu/CurveProtocol_circS.html"
+    ]
+  },
+  "insular_circular_sulcus": {
+    "zh": "岛叶环状沟",
+    "en": "Circular sulcus of insula",
+    "aliases": [
+      "岛叶",
+      "insula",
+      "岛盖",
+      "岛周沟",
+      "insular sulcus"
+    ],
+    "location": {
+      "zh": "在外侧沟深处，环绕岛叶的大部分边缘。高亮的沟标示岛叶与周围脑盖之间的边界。",
+      "en": "Deep in the lateral sulcus, it borders much of the insula. The highlighted groove traces the boundary between insula and surrounding opercula."
+    },
+    "function": {
+      "zh": "这条沟帮助定位岛叶。沟内侧的岛叶皮层参与感知心跳等身体内部变化。",
+      "en": "The groove helps locate the insula. Insular cortex on its inner side contributes to sensing internal changes such as one's heartbeat."
+    },
+    "example": {
+      "zh": "跑上楼后留意心跳，再沿高亮边界找一找参与这种内感受的皮层位于哪里。",
+      "en": "Notice your heartbeat after climbing stairs, then trace the highlighted border to locate cortex involved in sensing it."
+    },
+    "refs": [
+      "https://neuroimage.usc.edu/CurveProtocol_circS.html",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states",
+      "PoN 13.2 · Social Neuroscience · pp. 17"
+    ]
+  },
+  "calcarine_sulcus": {
+    "zh": "距状沟",
+    "en": "Calcarine sulcus",
+    "aliases": [
+      "calcarine fissure",
+      "V1",
+      "初级视觉皮层",
+      "primary visual cortex",
+      "striate cortex"
+    ],
+    "location": {
+      "zh": "位于枕叶内侧面。初级视觉皮层大部分沿沟的两岸分布。",
+      "en": "It runs on the medial occipital surface. Most primary visual cortex occupies the banks of this groove."
+    },
+    "function": {
+      "zh": "高亮显示沟的位置。相邻的初级视觉皮层保持视野的空间排列，并分析边缘等视觉特征。",
+      "en": "The highlight marks the groove. Adjacent primary visual cortex preserves the layout of the visual field and analyzes features such as edges."
+    },
+    "example": {
+      "zh": "从左侧枕叶内侧定位距状沟，想象右半视野中的光点投射到这条沟两岸的皮层。",
+      "en": "Locate the sulcus on the medial left occipital lobe. Imagine a light in the right visual field represented in cortex along its banks."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "PoN 11.1 · The Visual System, Perception · pp. 25, 31–35"
+    ]
+  },
+  "parahippocampal_gyrus": {
+    "zh": "海马旁回",
+    "en": "Parahippocampal gyrus",
+    "aliases": [
+      "海马旁皮层",
+      "海马回",
+      "内嗅皮层",
+      "entorhinal cortex",
+      "PHG"
+    ],
+    "location": {
+      "zh": "在颞叶内下表面，贴近海马。高亮的是整条脑回，其前部包含内嗅皮层。",
+      "en": "It follows the inferomedial temporal surface beside the hippocampus. The highlighted gyrus includes entorhinal cortex in its anterior portion."
+    },
+    "function": {
+      "zh": "其中多个皮层区参与情境和场景加工。内嗅皮层是海马与其他皮层交换信息的重要通路。",
+      "en": "Regions here contribute to context and scene processing. Entorhinal cortex provides a major route between the hippocampus and other cortical areas."
+    },
+    "example": {
+      "zh": "重访一间教室时，门的位置和桌椅的布局一起构成可识别的场景。",
+      "en": "When you revisit a classroom, the door position and desk arrangement combine into a recognizable scene."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-3-explicit-memories-episodic-and-semantic-memories",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-4-synaptic-mechanisms-of-long-term-memory",
+      "PoN 8.2 · Learning and Memory 2 · pp. 3"
+    ]
+  },
+  "transverse_temporal_gyri": {
+    "zh": "颞横回",
+    "en": "Transverse temporal gyri",
+    "aliases": [
+      "Heschl回",
+      "Heschl's gyrus",
+      "Heschl gyri",
+      "primary auditory cortex",
+      "A1",
+      "初级听觉皮层"
+    ],
+    "location": {
+      "zh": "位于颞叶上面、外侧沟内，自颞上回向内延伸。",
+      "en": "On the upper surface of the temporal lobe, these gyri extend inward from the superior temporal region within the lateral sulcus."
+    },
+    "function": {
+      "zh": "它们是寻找初级听觉皮层的解剖地标。皮层对声音频率的组织需要功能测量才能进一步描绘。",
+      "en": "These gyri are anatomical landmarks for primary auditory cortex. Functional measurements can further map how the cortex represents sound frequency."
+    },
+    "example": {
+      "zh": "听高音再听低音，早期听觉皮层中响应最强的区域可随频率改变。",
+      "en": "Listen to a high tone and then a low one. The strongest responses in early auditory cortex can shift with frequency."
+    },
+    "refs": [
+      "https://ncbi.nlm.nih.gov/mesh/68001303",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-2-how-does-acoustic-information-enter-the-brain"
+    ]
+  },
+  "inferior_frontal_gyrus": {
+    "zh": "额下回",
+    "en": "Inferior frontal gyrus",
+    "aliases": [
+      "IFG",
+      "布罗卡区",
+      "Broca's area",
+      "额下皮层"
+    ],
+    "location": {
+      "zh": "位于额叶外侧面的下部，在外侧沟上方。",
+      "en": "It lies low on the lateral surface of the frontal lobe, above the lateral sulcus."
+    },
+    "function": {
+      "zh": "在多数人的左半球，额下回的部分区域参与语言表达和根据语境选择词义。布罗卡区仅涉及其中一部分。",
+      "en": "In most people, parts of left inferior frontal cortex contribute to language production and selecting meanings in context. Broca's area occupies part of this gyrus."
+    },
+    "example": {
+      "zh": "说出“苹果”这个词时，是指水果还是公司，要结合上下文选择。",
+      "en": "Whether you mean a fruit or a company when saying “Apple” depends on the surrounding context."
+    },
+    "refs": [
+      "https://pubmed.ncbi.nlm.nih.gov/20851853/",
+      "https://www.ncbi.nlm.nih.gov/books/NBK10936/"
+    ]
+  },
+  "superior_temporal_gyrus": {
+    "zh": "颞上回",
+    "en": "Superior temporal gyrus",
+    "aliases": [
+      "STG",
+      "颞上回外侧部",
+      "superior temporal cortex"
+    ],
+    "location": {
+      "zh": "紧邻外侧沟下方，沿颞叶上缘向后延伸。模型显示其外侧部分。",
+      "en": "It extends backward along the upper border of the temporal lobe below the lateral sulcus. The model shows its lateral portion."
+    },
+    "function": {
+      "zh": "颞上回的不同区域参与分析复杂声音，包括对语音声学线索的加工。",
+      "en": "Different parts of the superior temporal gyrus help analyze complex sounds, including acoustic cues in speech."
+    },
+    "example": {
+      "zh": "电话里两个发音相近的词听起来略有不同，这些细微的声音差异有助于辨认词语。",
+      "en": "Two similar words on a phone call differ in small acoustic details that help you tell them apart."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-2-how-does-acoustic-information-enter-the-brain",
+      "https://www.ncbi.nlm.nih.gov/books/NBK10936/"
+    ]
+  },
+  "angular_gyrus": {
+    "zh": "角回",
+    "en": "Angular gyrus",
+    "aliases": [
+      "AG",
+      "角状回"
+    ],
+    "location": {
+      "zh": "位于顶下小叶后部，在颞上沟后端附近，与颞叶及枕叶相邻。",
+      "en": "It occupies the posterior inferior parietal lobule near the end of the superior temporal sulcus, close to temporal and occipital cortex."
+    },
+    "function": {
+      "zh": "角回参与多种联合加工。左角回有助于把词语所代表的概念组合成有意义的短语。",
+      "en": "The angular gyrus contributes to several forms of association. Left angular regions help combine word concepts into meaningful phrases."
+    },
+    "example": {
+      "zh": "理解“湿雨伞”时，你会把物体和状态连成一个概念。",
+      "en": "To understand “wet umbrella,” you combine an object and its condition into one concept."
+    },
+    "refs": [
+      "https://pubmed.ncbi.nlm.nih.gov/27030767/",
+      "https://www.ncbi.nlm.nih.gov/books/NBK10936/"
+    ]
+  },
+  "optic_chiasm": {
+    "zh": "视交叉",
+    "en": "Optic chiasm",
+    "aliases": [
+      "视神经交叉",
+      "optic chiasma"
+    ],
+    "location": {
+      "zh": "位于脑底部、下丘脑的下方，是两侧视神经纤维相遇的位置。",
+      "en": "It lies at the base of the brain below the hypothalamus, where fibers from the two optic nerves meet."
+    },
+    "function": {
+      "zh": "两眼鼻侧半视网膜的纤维在此交叉，颞侧半视网膜的纤维留在同侧。",
+      "en": "Fibers from the nasal half of each retina cross here, while fibers from the temporal half remain on their original side."
+    },
+    "example": {
+      "zh": "看正前方时，右半视野的信息同时进入两眼，交叉后的通路将它们汇入左侧视束。",
+      "en": "As you look straight ahead, the right visual field reaches both eyes. After the chiasm its signals travel in the left optic tract."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK10909/",
+      "PoN 11.1 · The Visual System, Perception · pp. 25"
+    ]
+  },
+  "optic_tract": {
+    "zh": "视束",
+    "en": "Optic tract",
+    "aliases": [
+      "视神经束",
+      "tractus opticus"
+    ],
+    "location": {
+      "zh": "视束从视交叉向后外方绕行，主要终止于同侧外侧膝状体。",
+      "en": "Each optic tract continues backward and laterally from the optic chiasm, with its main termination in the ipsilateral lateral geniculate body."
+    },
+    "function": {
+      "zh": "每侧视束携带两眼对侧半视野的信息。部分纤维也投向参与定向和反射的脑区。",
+      "en": "Each tract carries signals from the opposite visual hemifield of both eyes. Some fibers also reach regions involved in orienting and reflexes."
+    },
+    "example": {
+      "zh": "把左侧视束与左侧外侧膝状体依次找出，它们都参与处理右侧视野。",
+      "en": "Find the left optic tract, then the left lateral geniculate body. Both carry information about the right visual field."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "https://www.ncbi.nlm.nih.gov/books/NBK10909/",
+      "PoN 11.1 · The Visual System, Perception · pp. 25, 34"
+    ]
+  },
+  "medial_geniculate": {
+    "zh": "内侧膝状体",
+    "en": "Medial geniculate body",
+    "aliases": [
+      "内侧膝状核",
+      "MGB",
+      "MGN",
+      "medial geniculate nucleus"
+    ],
+    "location": {
+      "zh": "位于丘脑后下部，与相邻的外侧膝状体同为膝状体。",
+      "en": "It lies in the posteroinferior thalamus beside the lateral geniculate body."
+    },
+    "function": {
+      "zh": "这是听觉通路的丘脑中继，接收来自下丘的信号，经听辐射投向听觉皮层。",
+      "en": "This thalamic auditory relay receives signals from the inferior colliculus and projects through the auditory radiations to auditory cortex."
+    },
+    "example": {
+      "zh": "听门铃时，可以沿下丘、内侧膝状体到颞叶听觉皮层追踪这段通路。",
+      "en": "As a doorbell rings, trace this part of the auditory pathway from inferior colliculus to medial geniculate body and on to temporal auditory cortex."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-2-how-does-acoustic-information-enter-the-brain",
+      "https://ncbi.nlm.nih.gov/mesh/68001303"
+    ]
+  },
+  "fornix": {
+    "zh": "穹隆",
+    "en": "Fornix",
+    "aliases": [
+      "穹窿",
+      "fornical fibers"
+    ],
+    "location": {
+      "zh": "在胼胝体下方构成弧形白质束，由后方向内前方延伸。",
+      "en": "This arched white-matter tract lies below the corpus callosum and curves forward from the medial temporal region."
+    },
+    "function": {
+      "zh": "穹隆把海马与多个前脑结构联系起来，其中一部分纤维投向乳头体。",
+      "en": "The fornix links the hippocampus with several forebrain structures. One set of fibers projects to the mammillary bodies."
+    },
+    "example": {
+      "zh": "从海马出发沿弧形纤维向前追踪，可以理解远隔的记忆结构如何连接。",
+      "en": "Following the arched tract forward from the hippocampus shows how distant memory-related regions connect."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK575732/",
+      "PoN 9.1 · Attention and Emotion · pp. 13"
+    ]
+  },
+  "mammillary_body": {
+    "zh": "乳头体",
+    "en": "Mammillary body",
+    "aliases": [
+      "乳头小体",
+      "mammillary bodies",
+      "mamillary body"
+    ],
+    "location": {
+      "zh": "左右乳头体位于下丘脑底面，在垂体柄后方，从脑底较易定位。",
+      "en": "The paired mammillary bodies sit on the underside of the hypothalamus behind the pituitary stalk and are easiest to locate from below."
+    },
+    "function": {
+      "zh": "乳头体经穹隆接收部分海马输出，并投射至丘脑前核，参与记忆网络。",
+      "en": "They receive some hippocampal outputs through the fornix and project to anterior thalamic nuclei as part of a memory network."
+    },
+    "example": {
+      "zh": "先从脑底找到这个小突起，再向上定位丘脑，就能把两个相隔的记忆节点联系起来。",
+      "en": "Find the small prominence from below, then locate the thalamus above to relate these two nodes of the memory network."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK575732/",
+      "PoN 9.1 · Attention and Emotion · pp. 13"
+    ]
+  },
+  "third_ventricle": {
+    "zh": "第三脑室",
+    "en": "Third ventricle",
+    "aliases": [
+      "三脑室",
+      "third cerebral ventricle",
+      "第三脑室腔"
+    ],
+    "location": {
+      "zh": "在脑正中线，左右丘脑及下丘脑之间，形状狭窄。",
+      "en": "This narrow midline cavity lies between the two sides of the thalamus and hypothalamus."
+    },
+    "function": {
+      "zh": "它接收由侧脑室流入的脑脊液，液体随后经中脑水管流向第四脑室。",
+      "en": "It receives cerebrospinal fluid from the lateral ventricles and channels it through the cerebral aqueduct toward the fourth ventricle."
+    },
+    "example": {
+      "zh": "比较一个居中的第三脑室与两个分居两侧的侧脑室。",
+      "en": "Compare the one central third ventricle with the two lateral ventricles on either side."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+    ]
+  },
+  "fourth_ventricle": {
+    "zh": "第四脑室",
+    "en": "Fourth ventricle",
+    "aliases": [
+      "四脑室",
+      "fourth cerebral ventricle"
+    ],
+    "location": {
+      "zh": "在脑桥及延髓上部的后方，位于小脑前方。",
+      "en": "It lies behind the pons and upper medulla and in front of the cerebellum."
+    },
+    "function": {
+      "zh": "脑脊液从中脑水管进入第四脑室，再经多个开口进入脑和脊髓周围的蛛网膜下腔。",
+      "en": "Fluid enters through the cerebral aqueduct. Openings allow it to reach the subarachnoid space around the brain and spinal cord."
+    },
+    "example": {
+      "zh": "从侧面同时观察小脑和脑桥，找出两者之间容纳脑脊液的空间。",
+      "en": "View the cerebellum and pons together from the side and locate the fluid space between them."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+    ]
+  },
+  "superior_colliculus": {
+    "zh": "上丘",
+    "en": "Superior colliculus",
+    "aliases": [
+      "上丘脑盖",
+      "superior colliculi",
+      "SC"
+    ],
+    "location": {
+      "zh": "位于中脑背面，是上、下两对丘中位置较高且靠前的一对。",
+      "en": "It forms the upper, more rostral pair of mounds on the dorsal midbrain, above the inferior colliculi."
+    },
+    "function": {
+      "zh": "上丘整合感觉信号，帮助眼睛和头部迅速转向值得注意的位置。",
+      "en": "It integrates sensory signals to help direct the eyes and head toward locations that have drawn attention."
+    },
+    "example": {
+      "zh": "听到身侧一声响，你转头并把视线移向声源。",
+      "en": "A sound to one side prompts you to turn your head and shift your gaze toward its source."
+    },
+    "refs": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-2-how-does-acoustic-information-enter-the-brain"
+    ]
+  },
+  "inferior_colliculus": {
+    "zh": "下丘",
+    "en": "Inferior colliculus",
+    "aliases": [
+      "inferior colliculi",
+      "IC"
+    ],
+    "location": {
+      "zh": "位于中脑背面，在上丘的后下方。",
+      "en": "It lies on the dorsal midbrain below and caudal to the superior colliculus."
+    },
+    "function": {
+      "zh": "下丘汇集从脑干上行的听觉输入，并将加工后的信号传给丘脑内侧膝状体。",
+      "en": "It integrates ascending auditory inputs from the brainstem and relays processed signals to the medial geniculate body of the thalamus."
+    },
+    "example": {
+      "zh": "听见手机铃声时，声音信息经过下丘等多个中继才抵达听觉皮层。",
+      "en": "As your phone rings, signals pass through several relays, including the inferior colliculus, on their way to auditory cortex."
+    },
+    "refs": [
+      "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-2-how-does-acoustic-information-enter-the-brain"
+    ]
+  },
+  "cerebral_white_matter": {
+    "zh": "大脑白质",
+    "en": "Cerebral white matter",
+    "aliases": [
+      "髓质",
+      "white matter",
+      "大脑半球髓质"
+    ],
+    "location": {
+      "zh": "位于大脑皮层深面，环绕和穿行于多个深部结构之间。",
+      "en": "It lies beneath cerebral cortex and extends around and between deep structures."
+    },
+    "function": {
+      "zh": "白质内的轴突束连接同侧皮层、两侧半球及皮层与深部结构。模型显示白质整体轮廓。",
+      "en": "Axon bundles connect regions within a hemisphere, across hemispheres and with deeper structures. The model shows the overall white-matter shape."
+    },
+    "example": {
+      "zh": "比较位于皮层下的白质与跨越中线的胼胝体，后者是一束可单独识别的白质通路。",
+      "en": "Compare white matter beneath the cortex with the midline corpus callosum, one identifiable white-matter pathway."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    ]
+  },
+  "subcentral_gyrus": {
+    "zh": "中央下回及其前、后沟",
+    "en": "Subcentral gyrus and its anterior and posterior sulci",
+    "aliases": [
+      "中央下回",
+      "subcentral gyrus",
+      "下中央回"
+    ],
+    "location": {
+      "zh": "在中央沟的下端、外侧沟的上方，中央前回与中央后回在这里相连。高亮包括相邻的中央下沟。",
+      "en": "It lies at the lower end of the central sulcus, above the lateral sulcus, where precentral and postcentral gyri meet. The highlight includes the neighboring subcentral sulci."
+    },
+    "function": {
+      "zh": "这个脑回提供定位标志，可帮助识别外侧面上与脸、口部感觉和动作相关的周围皮层。",
+      "en": "It is a landmark for nearby lateral sensorimotor cortex associated with movements and sensations of the face and mouth."
+    },
+    "example": {
+      "zh": "沿中央沟向下找它的末端，再与额叶和顶叶其余部分的位置比较。",
+      "en": "Follow the central sulcus down to its lower tip and compare this position with the rest of the frontal and parietal lobes."
+    },
+    "refs": [
+      "https://lcn.salk.edu/publications/Revelant%20Publications/Destrieux%20Halgren%20-%20Automatic%20parcellation%202010.pdf",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    ]
+  },
+  "cortical_sulci": {
+    "zh": "其他脑叶间沟",
+    "en": "Other interlobar sulci",
+    "aliases": [
+      "皮层沟",
+      "大脑沟",
+      "cortical sulci",
+      "interlobar sulci"
+    ],
+    "location": {
+      "zh": "这些沟位于脑表面，是图谱归为这一组的其他脑叶间解剖标志。",
+      "en": "These grooves on the cerebral surface are additional interlobar landmarks grouped together in this atlas."
+    },
+    "function": {
+      "zh": "脑沟位于相邻脑回之间，可帮助辨认脑表面的折叠和脑叶之间的界线。",
+      "en": "Sulci lie between neighboring gyri and help identify cortical folds and the boundaries between lobes."
+    },
+    "example": {
+      "zh": "旋转脑表面，观察同一条沟如何从一个视角延伸到另一个视角。",
+      "en": "Rotate the surface and follow how a groove continues from one view into the next."
+    },
+    "refs": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://lcn.salk.edu/publications/Revelant%20Publications/Destrieux%20Halgren%20-%20Automatic%20parcellation%202010.pdf"
+    ]
+  }
+}

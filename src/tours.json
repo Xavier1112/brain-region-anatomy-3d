@@ -1,0 +1,157 @@
+[
+  {
+    "id": "memory",
+    "zh": "学习与记忆",
+    "en": "Learning and memory",
+    "question": {
+      "zh": "昨天坐在教室的哪个位置，今天是怎么想起来的？",
+      "en": "How do you remember where you sat in class yesterday?"
+    },
+    "steps": [
+      {
+        "region": "temporal_lobe",
+        "zh": "先从外侧找到颞叶。再向内观察，形成新事件记忆的重要结构藏在颞叶深部。",
+        "en": "Start with the temporal lobe from the side. Look inward to find structures that help form memories of new events."
+      },
+      {
+        "region": "parahippocampal_gyrus",
+        "zh": "找到颞叶内下方的海马旁回。场景布局为记忆提供背景，前部的内嗅皮层与海马交换信息。",
+        "en": "Find the parahippocampal gyrus on the lower medial temporal surface. Scene layout supplies context, and entorhinal cortex in the anterior part exchanges information with the hippocampus."
+      },
+      {
+        "region": "hippocampus",
+        "zh": "定位海马，想一想同一间教室里的两次课。海马网络帮助把各次经历的人、事和位置联系起来。",
+        "en": "Locate the hippocampus and imagine two lessons in the same room. Hippocampal networks help bind people, events and locations within each experience."
+      },
+      {
+        "region": "fornix",
+        "zh": "沿穹隆向前追踪。白质纤维把海马与乳头体等结构联系起来，记忆相关活动分布在多个节点。",
+        "en": "Follow the fornix forward. Its white-matter fibers connect the hippocampus with structures including the mammillary bodies, linking several nodes of the memory network."
+      }
+    ]
+  },
+  {
+    "id": "attention_emotion",
+    "zh": "注意与情绪",
+    "en": "Attention and emotion",
+    "question": {
+      "zh": "突然听到警报时，哪些变化让你停下来寻找声源？",
+      "en": "When an alarm sounds, what makes you stop and look for its source?"
+    },
+    "steps": [
+      {
+        "region": "amygdala",
+        "zh": "先想警报声为什么值得注意。杏仁核网络参与学习一个声音与威胁等结果之间的联系。",
+        "en": "First consider why the sound matters. Amygdala circuits help learn associations between a sound and outcomes such as threat."
+      },
+      {
+        "region": "superior_colliculus",
+        "zh": "定位中脑背面的上丘。来自多种感觉的信息能在这里影响眼睛和头部的转向。",
+        "en": "Find the superior colliculus on the back of the midbrain. Information from several senses can influence where the eyes and head turn."
+      },
+      {
+        "region": "insular_circular_sulcus",
+        "zh": "沿高亮的沟找岛叶的边界。警报后察觉心跳变快，涉及沟所围的岛叶皮层。",
+        "en": "Trace the highlighted groove to locate the insular boundary. Insular cortex inside that boundary contributes to sensing a faster heartbeat after the alarm."
+      },
+      {
+        "region": "cingulate_gyrus",
+        "zh": "最后看胼胝体上方的扣带回。它的前部参与评估当下需要投入多少注意和努力。",
+        "en": "Finish at the cingulate gyrus above the corpus callosum. Its anterior areas help evaluate how much attention and effort a situation calls for."
+      }
+    ]
+  },
+  {
+    "id": "reward",
+    "zh": "奖赏与行动选择",
+    "en": "Reward and action selection",
+    "question": {
+      "zh": "熟悉的按键不再得分时，为什么会尝试另一种选择？",
+      "en": "Why try another choice when a familiar button stops earning points?"
+    },
+    "steps": [
+      {
+        "region": "frontal_lobe",
+        "zh": "在额叶前部定位前额叶皮层的大致位置。规则和当前目标会影响下一次按键选择。",
+        "en": "Use the front of the frontal lobe to locate the general position of prefrontal cortex. Rules and current goals can guide the next choice."
+      },
+      {
+        "region": "midbrain",
+        "zh": "中脑内的腹侧被盖区有多巴胺神经元，部分会随奖赏预期与实际结果的差异而改变放电。这一步高亮整个中脑。",
+        "en": "The midbrain contains dopamine neurons in the ventral tegmental area. Some change their firing when an outcome differs from expectation. This step highlights the whole midbrain."
+      },
+      {
+        "region": "caudate",
+        "zh": "尾状核参与根据结果选择动作。靠近其头部与壳核的前下方交界还有伏隔核，它参与奖赏动机。当前选中的是尾状核。",
+        "en": "The caudate contributes to choosing actions from their outcomes. Near its lower anterior junction with the putamen lies the nucleus accumbens, involved in reward motivation. The selection shows the caudate."
+      },
+      {
+        "region": "putamen",
+        "zh": "转到壳核。长期练习可让反应更熟练，而任务规则改变时，原先的动作习惯可能需要更新。",
+        "en": "Turn to the putamen. Practice can make a response more fluent, while a rule change may call for revising an established habit."
+      }
+    ]
+  },
+  {
+    "id": "vision",
+    "zh": "从视交叉到枕叶",
+    "en": "From optic chiasm to occipital cortex",
+    "question": {
+      "zh": "注视正前方时，右边闪过的光点怎样到达左侧枕叶？",
+      "en": "How does a flash to the right of fixation reach the left occipital lobe?"
+    },
+    "steps": [
+      {
+        "region": "optic_chiasm",
+        "zh": "视交叉处，两眼鼻侧半视网膜纤维交叉。两眼中代表右半视野的信号由此汇向左侧。",
+        "en": "At the chiasm, fibers from the nasal half of each retina cross. Signals representing the right visual field from both eyes then travel on the left."
+      },
+      {
+        "region": "optic_tract",
+        "zh": "向后追踪左视束。这里的纤维已经按视野侧别汇合，包含来自两只眼睛的信息。",
+        "en": "Follow the left optic tract backward. Its fibers now share a visual hemifield and carry input from both eyes."
+      },
+      {
+        "region": "lateral_geniculate",
+        "zh": "在丘脑后外侧找到左外侧膝状体。它的神经元经视辐射把信号传到左侧枕叶。",
+        "en": "Locate the left lateral geniculate body at the posterolateral thalamus. Its neurons send signals through the optic radiations to the left occipital lobe."
+      },
+      {
+        "region": "calcarine_sulcus",
+        "zh": "沿左枕叶内侧的距状沟定位初级视觉皮层。沟的两岸含有对侧视野的有序表征，当前高亮的是沟。",
+        "en": "Use the calcarine sulcus on the medial left occipital lobe to locate primary visual cortex. Its banks contain an ordered map of the opposite visual field. The highlight traces the sulcus."
+      }
+    ]
+  },
+  {
+    "id": "movement",
+    "zh": "运动控制",
+    "en": "Movement control",
+    "question": {
+      "zh": "伸手拿杯子时，怎样选定动作、发出指令并修正误差？",
+      "en": "When reaching for a cup, how do you select a movement, send commands and correct an error?"
+    },
+    "steps": [
+      {
+        "region": "putamen",
+        "zh": "壳核接收来自感觉运动皮层的输入。它参与的基底节回路会影响哪些动作得到执行。",
+        "en": "The putamen receives input from sensorimotor cortex. Basal ganglia circuits that include it influence which actions are expressed."
+      },
+      {
+        "region": "globus_pallidus",
+        "zh": "在壳核内侧找到苍白球。其内侧部通过对丘脑等靶区的抑制性输出，调节与动作有关的活动。",
+        "en": "Find the globus pallidus medial to the putamen. Its internal segment regulates movement-related activity through inhibitory outputs to targets that include the thalamus."
+      },
+      {
+        "region": "precentral_gyrus",
+        "zh": "回到中央沟前方。中央前回的运动皮层参与发出到脑干和脊髓的下行指令。",
+        "en": "Return to the front of the central sulcus. Motor cortex in the precentral gyrus contributes descending commands to the brainstem and spinal cord."
+      },
+      {
+        "region": "cerebellum",
+        "zh": "最后转到小脑。若第一次伸手越过杯子，小脑参与用这次误差调整后续伸手动作。",
+        "en": "Finish at the cerebellum. If the first reach overshoots, cerebellar circuits help use that error to adjust a later reach."
+      }
+    ]
+  }
+]

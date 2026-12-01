@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>人脑交互解剖图谱 · Human Neuroanatomy Atlas</title>
+<link rel="stylesheet" href="assets/atlas.css">
+<script defer src="assets/atlas-data.js"></script><script defer src="assets/atlas-model.js"></script><script defer src="assets/atlas-app.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i></span><div><h1>人脑交互解剖图谱</h1><p lang="en">Human Neuroanatomy Atlas</p></div></div>
+  <div class="mast-actions"><span class="course-mark"><b>PoN</b><i></i> 神经科学</span><button id="about" class="btn-top" title="模型来源与使用说明"><span data-icon="info"></span><span>图谱说明</span></button></div>
+</header>
+<main class="workspace">
+  <button class="drawer-scrim" aria-label="关闭目录" tabindex="-1" hidden></button>
+  <nav class="library" aria-label="脑区与导览" id="library">
+    <div class="lib-head"><h2>图谱目录</h2><button class="mini drawer-close" title="关闭目录"><span data-icon="close"></span></button></div>
+    <div class="tabs"><button id="regions-tab" class="selected" aria-pressed="true">脑区索引</button><button id="tours-tab" aria-pressed="false">课程导览</button></div>
+    <div id="region-panel"><label class="search"><span data-icon="search"></span><input id="search" data-testid="search" placeholder="搜索中文 / English" type="search" autocomplete="off" aria-label="按中英文名或缩写搜索脑区"></label><div id="directory"></div></div>
+    <div id="tour-panel" hidden><div id="tour-list"></div></div>
+  </nav>
+  <section class="viewer" aria-label="交互三维模型">
+    <div class="viewer-bar"><button id="menu" class="dark-btn mobile-menu" aria-controls="library" aria-expanded="false"><span data-icon="list"></span>目录</button><span class="viewer-id"><i></i>三维视窗</span><div class="views"><label for="view">视角</label><select id="view" aria-label="选择解剖视角"><option value="oblique">斜侧面</option><option value="left">左侧面</option><option value="right">右侧面</option><option value="front">前面观</option><option value="back">后面观</option><option value="top">上面观</option><option value="bottom">下面观</option><option hidden value="custom">自由视角</option></select></div></div>
+    <div id="stage" tabindex="0" role="group" aria-label="三维人脑，拖动旋转，滚轮缩放，可通过脑区索引选择相同结构">
+      <div id="webgl"></div>
+      <div id="loading" role="status">正在载入脑模型…</div>
+      <div class="landmark" id="landmark" hidden><span id="landmark-zh"></span><small id="landmark-en"></small></div>
+      <div class="gizmo" title="解剖方向：L 左、R 右、A 前、P 后、S 上、I 下"><canvas id="gizmo" width="160" height="144" aria-label="动态解剖方向标"></canvas></div>
+      <div class="view-tools"><button id="zoom-in" class="dark-btn" title="放大" aria-label="放大"><span data-icon="plus"></span></button><button id="zoom-out" class="dark-btn" title="缩小" aria-label="缩小"><span data-icon="minus"></span></button><span></span><button id="reset" class="dark-btn" data-testid="reset" aria-label="回到全脑" title="回到全脑"><span data-icon="reset"></span></button></div>
+    </div>
+    <div class="viewer-foot"><div><span data-icon="rotate"></span><span class="input-hint">拖动旋转 · 滚轮缩放</span><span class="touch-hint">单指旋转 · 双指缩放</span></div><button id="isolate" data-testid="isolate" class="dark-btn" disabled aria-pressed="false"><span data-icon="isolate"></span><span id="iso-label">单独显示</span></button></div>
+  </section>
+  <aside class="study" id="study" aria-label="脑区双语学习卡">
+    <div id="tour-nav" hidden></div>
+    <section id="card" aria-live="polite"></section>
+  </aside>
+</main>
+<dialog id="about-dialog"><div class="dialog-top"><span class="mini-label">PoN · Human Neuroanatomy Atlas</span><button id="close-about" class="mini" aria-label="关闭"><span data-icon="close"></span></button></div><h2>图谱说明</h2>
+<h3>如何浏览</h3><p>拖动旋转，滚轮或双指缩放。点击模型或搜索脑区，查看中英文讲解。需要观察内部时，可选择侧别或点击“单独显示”。键盘用户可用 Tab 遍历控件，在三维视窗中用方向键旋转、加减键缩放。</p>
+<h3>方位与边界</h3><p>左、右以被观察者自身为准。L/R 为左/右，A/P 为前/后，S/I 为上/下。脑叶按源图谱的脑回分组；课程涉及的功能区与分区边界在相应卡片中说明。</p>
+<h3>模型与课程来源</h3><p>人体几何来自 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Z-Anatomy</a>，主创 Gauthier Kervyn、Marcin Zielinski。基础模型来自 BodyParts3D，The Database Center for Life Science。原项目另列 “Brainder” 与华盛顿大学白质模型等神经解剖参考。</p>
+<p>本图谱筛选和重组了脑区，调整了材质并加入中英学习内容。Z-Anatomy 及其衍生几何采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>；BodyParts3D 保留 <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/" target="_blank" rel="noopener">CC BY-SA 2.1 Japan</a> 署名。具体课件和参考来源列于各卡片底部。</p><p><a href="assets/SOURCES.txt" target="_blank" rel="noopener">完整模型署名与改编记录</a>。三维显示使用 Three.js。<a href="assets/three-LICENSE.txt" target="_blank" rel="noopener">Three.js MIT 许可证</a></p></dialog>
+<noscript>请在浏览器中启用 JavaScript，以使用离线三维图谱。</noscript>
+</body></html>
+
